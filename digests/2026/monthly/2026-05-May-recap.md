@@ -33,6 +33,6 @@ Deterministic mobile GUI simulation enables scalable RL with strong real-device 
 ---
 
 ➡️ Daily feed · [Telegram](https://t.me/papersdatacode) · [X](https://x.com/papersdatacode)  
-✉️ Weekly email · [The Weekly ML Signal](https://papersdatacode.com/?utm_source=f_gh_digest)  
+✉️ Newsletter · [The Weekly ML Signal](https://papersdatacode.com/?utm_source=f_gh_digest)  
 📋 Digests · [Papers.Data.Code | Digests](https://t.me/papersdatacode_digests)  
 🌐 Russian version · [Papers.Data.Code | Digests RU](https://t.me/papersdatacode_digests_ru)

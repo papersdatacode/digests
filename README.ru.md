@@ -26,7 +26,7 @@
 ## Где подписаться
 
 - ➡️ Ежедневная лента: [Telegram](https://t.me/papersdatacode_ru) · [X (EN)](https://x.com/papersdatacode)
-- ✉️ Лучшее за неделю по email (EN): [The Weekly ML Signal](https://papersdatacode.com/?utm_source=f_gh_readme_ru)
+- ✉️ Рассылка (EN): [The Weekly ML Signal](https://papersdatacode.com/?utm_source=f_gh_readme_ru)
 - 📋 Дайджесты: [Telegram](https://t.me/papersdatacode_digests_ru)
 - 🌐 English: [Daily feed](https://t.me/papersdatacode) · [Digests](https://t.me/papersdatacode_digests)
 
