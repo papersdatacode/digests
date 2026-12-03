@@ -60,4 +60,4 @@ MIT for metadata. Original papers and code retain their respective licenses.
 
 ## Contact
 
-📧 news@papersdatacode.com
+📧 contact@papersdatacode.com
