@@ -62,4 +62,4 @@ MIT для метаданных. Оригинальные статьи и код
 
 ## Контакт
 
-📧 news@papersdatacode.com
+📧 contact@papersdatacode.com
